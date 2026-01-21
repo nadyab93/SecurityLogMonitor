@@ -41,13 +41,13 @@ ALERT: Admin panel access attempt -> 2026-01-20 10:10:00 - ACCESS ATTEMPT - /adm
 ## Screenshots
 
 ### Script Running
-![Script Running](screenshots/script-run.png.png)
+![Script Running](screenshots/script-run.png)
 
 ### Failed Login Detection
-![Failed Login Alert](screenshots/failed-login.png.png)
+![Failed Login Alert](screenshots/failed-login.png)
 
 ### Admin Panel Access Detection
-![Admin Panel Alert](screenshots/admin-panel.png.png)
+![Admin Panel Alert](screenshots/admin-panel.png)
 
 ---
 
